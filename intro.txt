@@ -1,0 +1,2 @@
+Hello my name is Alireza Dadian.
+I'm learning git now, and this project is for exersise.
